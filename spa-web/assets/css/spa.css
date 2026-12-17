@@ -154,7 +154,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .price-card h3{margin:14px 0 4px;font-size:20px;font-weight:800;letter-spacing:-.02em}
 .price-card .price-note{color:var(--muted);font-size:13px;margin:0 0 18px}
 .price-big{
-  display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;
+  display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;
   font-size:44px;font-weight:900;letter-spacing:-.04em;line-height:1.05;color:var(--deep);
 }
 .price-big .cur{font-size:24px;font-weight:800;color:var(--green-dark)}
@@ -494,7 +494,12 @@ button,input,select,textarea{font:inherit;color:inherit}
   .course-table .c-pick{grid-column:1/-1;text-align:left;margin-top:10px}
   .course-table .pick-btn{width:100%}
   .sample-ribbon{top:auto;bottom:12px;right:12px;font-size:10px}
+  .toast{bottom:64px}
   .confirm .btn-row .btn{flex:1 1 100%}
+}
+@media (max-width:400px){
+  .brand small{display:none}
+  .lang button{padding:5px 8px}
 }
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
