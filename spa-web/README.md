@@ -39,3 +39,13 @@
 
 - 명의: `Namu / Molip Inc.` — 개인 실명은 넣지 않습니다.
 - 두 샘플 매장은 **가상**이며, 페이지마다 그 사실을 표시합니다(우측 상단 SAMPLE 배지, 하단 안내문).
+
+## 딥링크 (사전 입력)
+
+예약 폼은 쿼리로 미리 채울 수 있습니다. Namu 카드나 메일에 링크를 넣을 때 씁니다.
+
+    demo-danang-spa.html?course=oil60&date=2026-12-22&time=18:00&guests=2&room=couple
+    demo-hanoi-tour.html?course=hn-halong&date=2026-12-27&time=07:30&guests=3&pickup=Hotel%20name%201205&lang=en
+
+- 허용 키: `course`, `date`, `time`, `guests`, `room`, `pickup`, `notes`, `lang`
+- 날짜는 `YYYY-MM-DD`이며 오늘 이후만 적용됩니다.
