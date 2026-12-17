@@ -115,6 +115,90 @@
       });
     });
 
+    var currentRef = null;
+    var submitted = false;
+
+    /* Paints the confirmation panel and the ready-to-send message from the
+       form's current state, so a language switch re-localises it. */
+    function paintBooking() {
+      var opt = selectedOption();
+      if (!opt || !opt.value) return;
+
+      var nameEl = form.querySelector('[name="name"]');
+      var dateEl2 = form.querySelector('[name="date"]');
+      var timeEl = form.querySelector('[name="time"]');
+      var contactEl = form.querySelector('[name="contact"]');
+      var guestsEl = form.querySelector('[name="guests"]');
+      var roomEl = form.querySelector('[name="room"]');
+      var notesEl = form.querySelector('[name="notes"]');
+      var channelEl = form.querySelector('[name="channel"]');
+      var pickupEl = form.querySelector('[name="pickup"]');
+      var lang = document.documentElement.lang || 'ko';
+
+      var price = parseInt(opt.getAttribute('data-price') || '0', 10);
+      var per = opt.getAttribute('data-per') || 'person';
+      var optName = opt.textContent.trim();
+      var duration = opt.getAttribute('data-dur-' + lang) || '';
+      var people = guestsEl ? Math.max(1, parseInt(guestsEl.value || '1', 10)) : 1;
+      var total = per === 'room' ? price : price * people;
+      var roomTxt = roomEl && roomEl.selectedIndex > 0 ? roomEl.options[roomEl.selectedIndex].textContent.trim() : '';
+      var chanTxt = channelEl && channelEl.selectedIndex > 0 ? channelEl.options[channelEl.selectedIndex].textContent.trim() : '';
+      var pickupTxt = pickupEl ? pickupEl.value.trim() : '';
+      var notesTxt = notesEl ? notesEl.value.trim() : '';
+      var nameTxt = nameEl ? nameEl.value.trim() : '';
+      var contactTxt = contactEl ? contactEl.value.trim() : '';
+      var whenTxt = ((dateEl2 ? dateEl2.value : '') + ' ' + (timeEl ? timeEl.value : '')).trim();
+
+      var set = function (sel, val) { var el = $(sel); if (el) el.textContent = val; };
+      set('#bk-code', currentRef || '');
+      set('#bks-name', nameTxt);
+      set('#bks-course', optName + (duration ? ' · ' + duration : ''));
+      set('#bks-when', whenTxt);
+      set('#bks-guests', '× ' + people + (roomTxt ? ' · ' + roomTxt : ''));
+      set('#bks-contact', contactTxt + (chanTxt ? ' (' + chanTxt + ')' : ''));
+      set('#bks-total', vnd(total) + (per === 'person' && people > 1 ? ' (' + vnd(price) + ' × ' + people + ')' : ''));
+
+      var noteRow = $('#bk-note-row');
+      if (notesTxt) {
+        set('#bks-note', notesTxt);
+        if (noteRow) noteRow.style.display = '';
+      } else if (noteRow) {
+        noteRow.style.display = 'none';
+      }
+
+      var pickupRow = $('#bk-pickup-row');
+      if (pickupRow) {
+        if (pickupTxt) { set('#bks-pickup', pickupTxt); pickupRow.style.display = ''; }
+        else pickupRow.style.display = 'none';
+      }
+
+      var lines = [
+        '[Namu booking] ' + (currentRef || ''),
+        'Shop: ' + (form.getAttribute('data-shop-name') || ''),
+        'Name: ' + nameTxt,
+        'Course: ' + optName + (duration ? ' (' + duration + ')' : ''),
+        'Date/Time: ' + whenTxt,
+        'Guests: ' + people + (roomTxt ? ' / ' + roomTxt : ''),
+        pickupTxt ? 'Pickup hotel: ' + pickupTxt : null,
+        'Contact: ' + contactTxt + (chanTxt ? ' / ' + chanTxt : ''),
+        'Estimated: ' + vnd(total) + ' ' + usdApprox(total),
+        notesTxt ? 'Note: ' + notesTxt : null
+      ].filter(Boolean).join('\n');
+      window.__namuLastMessage = lines;
+
+      // email channel works for real (opens the guest's mail app)
+      var mail = $('#bk-email');
+      if (mail) {
+        var subject = '[' + (currentRef || '') + '] ' + (form.getAttribute('data-shop-name') || 'Spa') + ' booking';
+        mail.href = 'mailto:' + (shopEmail || '') + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines);
+      }
+    }
+
+    // re-localise the confirmation panel when the guest changes language
+    document.addEventListener('namu:lang', function () {
+      if (submitted) paintBooking();
+    });
+
     function selectedOption() {
       var sel = form.querySelector('[name="course"]');
       if (!sel || sel.selectedIndex < 0) return null;
@@ -167,63 +251,9 @@
         return;
       }
 
-      var opt = selectedOption();
-      var price = opt ? parseInt(opt.getAttribute('data-price') || '0', 10) : 0;
-      var per = opt ? (opt.getAttribute('data-per') || 'person') : 'person';
-      var optName = opt ? opt.textContent.trim() : '';
-      var duration = opt ? (opt.getAttribute('data-dur-' + (document.documentElement.lang || 'ko')) || opt.getAttribute('data-duration') || '') : '';
-      var people = guests ? Math.max(1, parseInt(guests.value || '1', 10)) : 1;
-      var total = per === 'room' ? price : price * people;
-
-      var ref = code(prefix);
-      var roomTxt = room && room.selectedIndex > 0 ? room.options[room.selectedIndex].textContent.trim() : '';
-      var chanTxt = channel && channel.selectedIndex > 0 ? channel.options[channel.selectedIndex].textContent.trim() : '';
-
-      // fill the confirmation panel
-      var set = function (sel, val) { var el = $(sel); if (el) el.textContent = val; };
-      set('#bk-code', ref);
-      set('#bks-name', fields.name.value.trim());
-      set('#bks-course', optName + (duration ? ' · ' + duration : ''));
-      set('#bks-when', fields.date.value + ' ' + fields.time.value);
-      set('#bks-guests', '× ' + people + (roomTxt ? ' · ' + roomTxt : ''));
-      set('#bks-contact', fields.contact.value.trim() + (chanTxt ? ' (' + chanTxt + ')' : ''));
-      set('#bks-total', vnd(total) + (per === 'person' && people > 1 ? ' (' + vnd(price) + ' × ' + people + ')' : ''));
-
-      var noteRow = $('#bk-note-row');
-      if (notes && notes.value.trim()) {
-        set('#bks-note', notes.value.trim());
-        if (noteRow) noteRow.style.display = '';
-      } else if (noteRow) {
-        noteRow.style.display = 'none';
-      }
-
-      var pickupRow = $('#bk-pickup-row');
-      var pickupTxt = pickup ? pickup.value.trim() : '';
-      if (pickupRow) {
-        if (pickupTxt) { set('#bks-pickup', pickupTxt); pickupRow.style.display = ''; }
-        else pickupRow.style.display = 'none';
-      }
-
-      var lines = [
-        '[Namu booking] ' + ref,
-        'Shop: ' + (form.getAttribute('data-shop-name') || ''),
-        'Name: ' + fields.name.value.trim(),
-        'Course: ' + optName + (duration ? ' (' + duration + ')' : ''),
-        'Date/Time: ' + fields.date.value + ' ' + fields.time.value,
-        'Guests: ' + people + (roomTxt ? ' / ' + roomTxt : ''),
-        pickupTxt ? 'Pickup hotel: ' + pickupTxt : null,
-        'Contact: ' + fields.contact.value.trim() + (chanTxt ? ' / ' + chanTxt : ''),
-        'Estimated: ' + vnd(total) + ' ' + usdApprox(total),
-        notes && notes.value.trim() ? 'Note: ' + notes.value.trim() : null
-      ].filter(Boolean).join('\n');
-      window.__namuLastMessage = lines;
-
-      // email channel works for real (opens the guest's mail app)
-      var mail = $('#bk-email');
-      if (mail) {
-        var subject = '[' + ref + '] ' + (form.getAttribute('data-shop-name') || 'Spa') + ' booking';
-        mail.href = 'mailto:' + (shopEmail || '') + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines);
-      }
+      currentRef = code(prefix);
+      submitted = true;
+      paintBooking();
 
       var confirmBox = $('#bk-confirm');
       if (confirmBox) {
