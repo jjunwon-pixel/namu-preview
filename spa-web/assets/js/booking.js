@@ -137,8 +137,11 @@
 
       var price = parseInt(opt.getAttribute('data-price') || '0', 10);
       var per = opt.getAttribute('data-per') || 'person';
-      var optName = opt.textContent.trim();
+      // drop the trailing price from the option label; the summary shows money elsewhere
+      var optName = opt.textContent.trim().replace(/\s*·\s*[\d.,]+\s*₫\s*$/, '');
       var duration = opt.getAttribute('data-dur-' + lang) || '';
+      var durHead = duration ? duration.split(' ')[0] : '';
+      var showDur = duration && optName.indexOf(durHead) === -1;
       var people = guestsEl ? Math.max(1, parseInt(guestsEl.value || '1', 10)) : 1;
       var total = per === 'room' ? price : price * people;
       var roomTxt = roomEl && roomEl.selectedIndex > 0 ? roomEl.options[roomEl.selectedIndex].textContent.trim() : '';
@@ -152,7 +155,7 @@
       var set = function (sel, val) { var el = $(sel); if (el) el.textContent = val; };
       set('#bk-code', currentRef || '');
       set('#bks-name', nameTxt);
-      set('#bks-course', optName + (duration ? ' · ' + duration : ''));
+      set('#bks-course', optName + (showDur ? ' · ' + duration : ''));
       set('#bks-when', whenTxt);
       set('#bks-guests', '× ' + people + (roomTxt ? ' · ' + roomTxt : ''));
       set('#bks-contact', contactTxt + (chanTxt ? ' (' + chanTxt + ')' : ''));
@@ -176,7 +179,7 @@
         '[Namu booking] ' + (currentRef || ''),
         'Shop: ' + (form.getAttribute('data-shop-name') || ''),
         'Name: ' + nameTxt,
-        'Course: ' + optName + (duration ? ' (' + duration + ')' : ''),
+        'Course: ' + optName + (showDur ? ' (' + duration + ')' : ''),
         'Date/Time: ' + whenTxt,
         'Guests: ' + people + (roomTxt ? ' / ' + roomTxt : ''),
         pickupTxt ? 'Pickup hotel: ' + pickupTxt : null,
