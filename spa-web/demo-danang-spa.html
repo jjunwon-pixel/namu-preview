@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-ko="Sen Biển Spa — 다낭 미케 비치 스파 (샘플)" data-en="Sen Biển Spa — Mỹ Khê Beach spa, Da Nang (sample)" data-vi="Sen Biển Spa — Spa biển Mỹ Khê, Đà Nẵng (bản mẫu)">Sen Biển Spa — 다낭 미케 비치 스파 (샘플)</title>
+<meta name="description" content="다낭 미케 비치 스파 샘플 페이지. 코스별 가격·소요시간, 1인실·커플룸·패밀리룸, 예약 폼 (한/영/베).">
+<meta name="theme-color" content="#0B2A22">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D9E75'/%3E%3Cpath d='M16 8c4 3 6 6 6 9a6 6 0 1 1-12 0c0-3 2-6 6-9z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800;900&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/spa.css">
+</head>
+<body>
+
+<div class="sample-ribbon" data-ko="SAMPLE · 가상 매장" data-en="SAMPLE · demo shop" data-vi="BẢN MẪU · spa hư cấu">SAMPLE · 가상 매장</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1D9E75"/><path d="M16 7c4.2 3.2 6.3 6.3 6.3 9.3A6.3 6.3 0 0 1 16 22.6a6.3 6.3 0 0 1-6.3-6.3C9.7 13.3 11.8 10.2 16 7z" fill="#fff"/></svg>
+      <span>Sen Biển</span>
+      <small>spa · đà nẵng</small>
+    </a>
+    <nav class="nav">
+      <a href="#courses" data-ko="코스·가격" data-en="Courses" data-vi="Liệu trình">코스·가격</a>
+      <a href="#rooms" data-ko="객실" data-en="Rooms" data-vi="Phòng">객실</a>
+      <a href="#info" data-ko="위치·이용안내" data-en="Visit" data-vi="Vị trí">위치·이용안내</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang-btn="ko" aria-pressed="true">KO</button>
+        <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+        <button type="button" data-lang-btn="vi" aria-pressed="false">VI</button>
+      </div>
+      <a class="btn btn--primary btn--sm" href="#booking" data-ko="예약" data-en="Book" data-vi="Đặt lịch">예약</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="shop-hero">
+    <div class="wrap">
+      <span class="eyebrow" style="color:#8FE3C4">ĐÀ NẴNG · MỸ KHÊ BEACH</span>
+      <h1>Sen Biển Spa</h1>
+      <p class="tagline" data-ko="미케 비치에서 3분. 바다 보고 들어와 발 담그고, 60분 뒤에는 몸이 가벼워집니다."
+         data-en="Three minutes from Mỹ Khê Beach. Wash the sand off, lie down, and walk out lighter an hour later."
+         data-vi="Cách biển Mỹ Khê 3 phút. Rửa chân, nằm xuống, và một giờ sau bước ra nhẹ nhõm.">미케 비치에서 3분. 바다 보고 들어와 발 담그고, 60분 뒤에는 몸이 가벼워집니다.</p>
+      <ul class="shop-meta">
+        <li>🕙 <span data-ko="매일 10:00 – 23:00" data-en="Daily 10:00 – 23:00" data-vi="Hàng ngày 10:00 – 23:00">매일 10:00 – 23:00</span></li>
+        <li>🏖️ <span data-ko="미케 비치 도보 3분" data-en="3 min walk from Mỹ Khê Beach" data-vi="Cách biển Mỹ Khê 3 phút đi bộ">미케 비치 도보 3분</span></li>
+        <li>🇰🇷 <span data-ko="한국어 응대 가능" data-en="Korean-speaking staff" data-vi="Nhân viên nói tiếng Hàn">한국어 응대 가능</span></li>
+        <li>💳 <span data-ko="카드·현금·QR 결제" data-en="Card, cash, QR" data-vi="Thẻ, tiền mặt, QR">카드·현금·QR 결제</span></li>
+      </ul>
+      <div class="btn-row">
+        <a class="btn btn--primary" href="#booking" data-ko="예약하기" data-en="Book now" data-vi="Đặt lịch ngay">예약하기</a>
+        <a class="btn btn--ghost" href="#courses" data-ko="코스·가격 먼저 보기" data-en="See courses &amp; prices" data-vi="Xem liệu trình &amp; giá">코스·가격 먼저 보기</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES -->
+  <section class="section section--cream" id="courses">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-ko="코스 · 가격" data-en="Courses &amp; prices" data-vi="Liệu trình &amp; giá">코스 · 가격</span>
+        <h2 data-ko="8개 코스, 걸리는 시간과 가격을 미리 확인하세요" data-en="Eight courses — check the time and the price before you come" data-vi="Tám liệu trình — xem thời lượng và giá trước khi đến">8개 코스, 걸리는 시간과 가격을 미리 확인하세요</h2>
+        <p data-ko="가격은 1인 기준이며 커플·패밀리 패키지는 2인·4인 기준입니다. 팁은 포함되어 있지 않습니다."
+           data-en="Prices are per person; couple and family packages are for two and four. Tips are not included."
+           data-vi="Giá theo mỗi người; gói đôi và gia đình tính cho 2 và 4 người. Giá chưa gồm tiền boa.">가격은 1인 기준이며 커플·패밀리 패키지는 2인·4인 기준입니다. 팁은 포함되어 있지 않습니다.</p>
+      </div>
+
+      <table class="course-table">
+        <thead>
+          <tr>
+            <th data-ko="코스" data-en="Course" data-vi="Liệu trình">코스</th>
+            <th data-ko="소요시간" data-en="Duration" data-vi="Thời lượng">소요시간</th>
+            <th data-ko="가격 (VND)" data-en="Price (VND)" data-vi="Giá (VND)">가격 (VND)</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="c-name"><span data-ko="헤드 &amp; 숄더 마사지" data-en="Head &amp; shoulder massage" data-vi="Massage đầu &amp; vai">헤드 &amp; 숄더 마사지</span><small data-ko="앉아서 받는 짧은 코스" data-en="Short session, seated" data-vi="Buổi ngắn, ngồi">앉아서 받는 짧은 코스</small></td>
+            <td class="c-time" data-ko="30분" data-en="30 min" data-vi="30 phút">30분</td>
+            <td class="c-price">350.000₫<small>≈ 19,000원</small></td>
+            <td class="c-pick"><button class="pick-btn" type="button" data-pick-course="head30" data-ko="이 코스로 예약" data-en="Book this" data-vi="Đặt lịch">이 코스로 예약</button></td>
+          </tr>
+          <tr>
+            <td class="c-name"><span data-ko="발 마사지" data-en="Foot massage" data-vi="Massage chân">발 마사지</span><small data-ko="따뜻한 허브 물에 발을 담근 뒤" data-en="Warm herbal foot soak first" data-vi="Ngâm chân nước thảo mộc ấm">따뜻한 허브 물에 발을 담근 뒤</small></td>
+            <td class="c-time" data-ko="45분" data-en="45 min" data-vi="45 phút">45분</td>
+            <td class="c-price">400.000₫<small>≈ 22,000원</small></td>
+            <td class="c-pick"><button class="pick-btn" type="button" data-pick-course="foot45" data-ko="이 코스로 예약" data-en="Book this" data-vi="Đặt lịch">이 코스로 예약</button></td>
+          </tr>
+          <tr>
+            <td class="c-name"><span data-ko="전신 오일 마사지" data-en="Full-body oil massage" data-vi="Massage toàn thân bằng dầu">전신 오일 마사지</span><small data-ko="가장 많이 예약되는 기본 코스" data-en="The course most guests choose" data-vi="Liệu trình khách chọn nhiều nhất">가장 많이 예약되는 기본 코스</small></td>
+            <td class="c-time" data-ko="60분" data-en="60 min" data-vi="60 phút">60분</td>
+            <td class="c-price">550.000₫<small>≈ 30,000원</small></td>
+            <td class="c-pick"><button class="pick-btn" type="button" data-pick-course="oil60" data-ko="이 코스로 예약" data-en="Book this" data-vi="Đặt lịch">이 코스로 예약</button></td>
+          </tr>
+          <tr>
+            <td class="c-name"><span data-ko="아로마 스톤" data-en="Aroma hot stone" data-vi="Đá nóng tinh dầu">아로마 스톤</span><small data-ko="따뜻한 스톤으로 뭉친 곳을 풉니다" data-en="Warm stones on the tight spots" data-vi="Đá nóng làm mềm các điểm căng">따뜻한 스톤으로 뭉친 곳을 풉니다</small></td>
+            <td class="c-time" data-ko="90분" data-en="90 min" data-vi="90 phút">90분</td>
+            <td class="c-price">750.000₫<small>≈ 41,000원</small></td>
+            <td class="c-pick"><button class="pick-btn" type="button" data-pick-course="aroma90" data-ko="이 코스로 예약" data-en="Book this" data-vi="Đặt lịch">이 코스로 예약</button></td>
+          </tr>
+          <tr>
+            <td class="c-name"><span data-ko="4핸드 마사지" data-en="Four-hand massage" data-vi="Massage 4 tay">4핸드 마사지</span><small data-ko="테라피스트 두 명이 함께" data-en="Two therapists at once" data-vi="Hai kỹ thuật viên cùng lúc">테라피스트 두 명이 함께</small></td>
+            <td class="c-time" data-ko="60분" data-en="60 min" data-vi="60 phút">60분</td>
+            <td class="c-price">850.000₫<small>≈ 46,000원</small></td>
+            <td class="c-pick"><button class="pick-btn" type="button" data-pick-course="four60" data-ko="이 코스로 예약" data-en="Book this" data-vi="Đặt lịch">이 코스로 예약</button></td>
+          </tr>
+          <tr>
+            <td class="c-name"><span data-ko="스파 콤보" data-en="Spa combo" data-vi="Combo spa">스파 콤보</span><small data-ko="사우나 + 마사지 + 발 관리" data-en="Sauna + massage + foot care" data-vi="Xông hơi + massage + chăm sóc chân">사우나 + 마사지 + 발 관리</small></td>
+            <td class="c-time" data-ko="120분" data-en="120 min" data-vi="120 phút">120분</td>
+            <td class="c-price">1.100.000₫<small>≈ 59,000원</small></td>
+            <td class="c-pick"><button class="pick-btn" type="button" data-pick-course="combo120" data-ko="이 코스로 예약" data-en="Book this" data-vi="Đặt lịch">이 코스로 예약</button></td>
+          </tr>
+          <tr>
+            <td class="c-name"><span data-ko="커플 패키지 (2인)" data-en="Couple package (2)" data-vi="Gói đôi (2 người)">커플 패키지 (2인)</span><small data-ko="커플룸 · 전신 오일 90분" data-en="Couple room · 90 min full-body oil" data-vi="Phòng đôi · 90 phút dầu toàn thân">커플룸 · 전신 오일 90분</small></td>
+            <td class="c-time" data-ko="90분" data-en="90 min" data-vi="90 phút">90분</td>
+            <td class="c-price">1.500.000₫<small>≈ 81,000원 / 2인</small></td>
+            <td class="c-pick"><button class="pick-btn" type="button" data-pick-course="couple90" data-ko="이 코스로 예약" data-en="Book this" data-vi="Đặt lịch">이 코스로 예약</button></td>
+          </tr>
+          <tr>
+            <td class="c-name"><span data-ko="패밀리 패키지 (4인)" data-en="Family package (4)" data-vi="Gói gia đình (4 người)">패밀리 패키지 (4인)</span><small data-ko="패밀리룸 · 마사지 + 발 관리 120분" data-en="Family room · massage + foot care, 120 min" data-vi="Phòng gia đình · massage + chăm sóc chân 120 phút">패밀리룸 · 마사지 + 발 관리 120분</small></td>
+            <td class="c-time" data-ko="120분" data-en="120 min" data-vi="120 phút">120분</td>
+            <td class="c-price">2.400.000₫<small>≈ 130,000원 / 4인</small></td>
+            <td class="c-pick"><button class="pick-btn" type="button" data-pick-course="family120" data-ko="이 코스로 예약" data-en="Book this" data-vi="Đặt lịch">이 코스로 예약</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ROOMS -->
+  <section class="section section--white" id="rooms">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-ko="객실" data-en="Rooms" data-vi="Phòng">객실</span>
+        <h2 data-ko="혼자, 둘이, 가족이 — 방을 나눠 씁니다" data-en="Alone, as a pair, or as a family — separate rooms" data-vi="Một mình, hai người, hay cả gia đình — phòng riêng">혼자, 둘이, 가족이 — 방을 나눠 씁니다</h2>
+        <p data-ko="모든 객실은 문이 있는 개별실이고, 샤워실과 개인 사물함이 함께 있습니다."
+           data-en="Every room is private with a door, plus a shower and a locker."
+           data-vi="Mỗi phòng đều riêng, có cửa, kèm phòng tắm và tủ đồ cá nhân.">모든 객실은 문이 있는 개별실이고, 샤워실과 개인 사물함이 함께 있습니다.</p>
+      </div>
+      <div class="rooms">
+        <article class="room">
+          <div class="room-art"></div>
+          <div class="room-body">
+            <h3 data-ko="1인실" data-en="Single room" data-vi="Phòng đơn">1인실</h3>
+            <p data-ko="조용한 개별실. 혼자 오셔서 코스 하나 받고 가시기 좋습니다."
+               data-en="A quiet private room, made for one course on your own."
+               data-vi="Phòng riêng yên tĩnh, phù hợp khi đi một mình.">조용한 개별실. 혼자 오셔서 코스 하나 받고 가시기 좋습니다.</p>
+            <span class="cap" data-ko="1인 · 6실" data-en="1 guest · 6 rooms" data-vi="1 khách · 6 phòng">1인 · 6실</span>
+          </div>
+        </article>
+        <article class="room">
+          <div class="room-art"></div>
+          <div class="room-body">
+            <h3 data-ko="커플룸" data-en="Couple room" data-vi="Phòng đôi">커플룸</h3>
+            <p data-ko="두 사람이 같은 방에서 나란히 받습니다. 여행 온 부부·친구에게 인기입니다."
+               data-en="Two beds side by side in one room — popular with couples and friends travelling together."
+               data-vi="Hai giường cạnh nhau trong một phòng — được các cặp đôi và nhóm bạn ưa thích.">두 사람이 같은 방에서 나란히 받습니다. 여행 온 부부·친구에게 인기입니다.</p>
+            <span class="cap" data-ko="2인 · 4실" data-en="2 guests · 4 rooms" data-vi="2 khách · 4 phòng">2인 · 4실</span>
+          </div>
+        </article>
+        <article class="room">
+          <div class="room-art"></div>
+          <div class="room-body">
+            <h3 data-ko="패밀리룸" data-en="Family room" data-vi="Phòng gia đình">패밀리룸</h3>
+            <p data-ko="네 명까지 함께. 아이와 오시면 발 관리부터 시작합니다."
+               data-en="Up to four together. With children, we start with foot care."
+               data-vi="Tối đa bốn người. Đi cùng trẻ nhỏ, chúng tôi bắt đầu bằng chăm sóc chân.">네 명까지 함께. 아이와 오시면 발 관리부터 시작합니다.</p>
+            <span class="cap" data-ko="최대 4인 · 2실" data-en="Up to 4 · 2 rooms" data-vi="Tối đa 4 · 2 phòng">최대 4인 · 2실</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="section section--sand" id="booking">
+    <div class="wrap">
+      <div class="package-grid">
+        <div>
+          <div class="section-head" style="margin-bottom:26px">
+            <span class="eyebrow" data-ko="예약" data-en="Booking" data-vi="Đặt lịch">예약</span>
+            <h2 data-ko="3분이면 예약이 끝납니다" data-en="Booking takes three minutes" data-vi="Đặt lịch chỉ mất 3 phút">3분이면 예약이 끝납니다</h2>
+            <p data-ko="아래에서 코스와 시간을 고르고 연락처를 남겨 주세요. 확인 후 Zalo·카카오톡·이메일로 답장 드립니다."
+               data-en="Choose a course and a time, leave a contact. We confirm by Zalo, KakaoTalk or email."
+               data-vi="Chọn liệu trình và giờ, để lại liên hệ. Chúng tôi xác nhận qua Zalo, KakaoTalk hoặc email.">아래에서 코스와 시간을 고르고 연락처를 남겨 주세요. 확인 후 Zalo·카카오톡·이메일로 답장 드립니다.</p>
+          </div>
+
+          <form class="form-card" id="booking-form"
+                data-shop-name="Sen Biển Spa" data-shop-email="booking@senbienspa.example" data-code-prefix="DN" data-sample="true" novalidate>
+            <div class="form-grid">
+              <div class="field field--full">
+                <label for="bk-course" data-ko="코스 *" data-en="Course *" data-vi="Liệu trình *">코스 *</label>
+                <select id="bk-course" name="course">
+                  <option value="" data-ko="코스를 선택하세요" data-en="Choose a course" data-vi="Chọn liệu trình">코스를 선택하세요</option>
+                  <option value="head30" data-price="350000" data-per="person" data-dur-ko="30분" data-dur-en="30 min" data-dur-vi="30 phút" data-ko="헤드 &amp; 숄더 마사지 · 350.000₫" data-en="Head &amp; shoulder massage · 350,000₫" data-vi="Massage đầu &amp; vai · 350.000₫">헤드 &amp; 숄더 마사지 · 350.000₫</option>
+                  <option value="foot45" data-price="400000" data-per="person" data-dur-ko="45분" data-dur-en="45 min" data-dur-vi="45 phút" data-ko="발 마사지 · 400.000₫" data-en="Foot massage · 400,000₫" data-vi="Massage chân · 400.000₫">발 마사지 · 400.000₫</option>
+                  <option value="oil60" data-price="550000" data-per="person" data-dur-ko="60분" data-dur-en="60 min" data-dur-vi="60 phút" data-ko="전신 오일 마사지 · 550.000₫" data-en="Full-body oil massage · 550,000₫" data-vi="Massage toàn thân bằng dầu · 550.000₫">전신 오일 마사지 · 550.000₫</option>
+                  <option value="aroma90" data-price="750000" data-per="person" data-dur-ko="90분" data-dur-en="90 min" data-dur-vi="90 phút" data-ko="아로마 스톤 · 750.000₫" data-en="Aroma hot stone · 750,000₫" data-vi="Đá nóng tinh dầu · 750.000₫">아로마 스톤 · 750.000₫</option>
+                  <option value="four60" data-price="850000" data-per="person" data-dur-ko="60분" data-dur-en="60 min" data-dur-vi="60 phút" data-ko="4핸드 마사지 · 850.000₫" data-en="Four-hand massage · 850,000₫" data-vi="Massage 4 tay · 850.000₫">4핸드 마사지 · 850.000₫</option>
+                  <option value="combo120" data-price="1100000" data-per="person" data-dur-ko="120분" data-dur-en="120 min" data-dur-vi="120 phút" data-ko="스파 콤보 · 1.100.000₫" data-en="Spa combo · 1,100,000₫" data-vi="Combo spa · 1.100.000₫">스파 콤보 · 1.100.000₫</option>
+                  <option value="couple90" data-price="1500000" data-per="room" data-dur-ko="90분" data-dur-en="90 min" data-dur-vi="90 phút" data-ko="커플 패키지 (2인) · 1.500.000₫" data-en="Couple package (2) · 1,500,000₫" data-vi="Gói đôi (2 người) · 1.500.000₫">커플 패키지 (2인) · 1.500.000₫</option>
+                  <option value="family120" data-price="2400000" data-per="room" data-dur-ko="120분" data-dur-en="120 min" data-dur-vi="120 phút" data-ko="패밀리 패키지 (4인) · 2.400.000₫" data-en="Family package (4) · 2,400,000₫" data-vi="Gói gia đình (4 người) · 2.400.000₫">패밀리 패키지 (4인) · 2.400.000₫</option>
+                </select>
+                <span class="err-msg" data-ko="코스를 골라 주세요." data-en="Please choose a course." data-vi="Vui lòng chọn liệu trình.">코스를 골라 주세요.</span>
+              </div>
+
+              <div class="field">
+                <label for="bk-date" data-ko="날짜 *" data-en="Date *" data-vi="Ngày *">날짜 *</label>
+                <input id="bk-date" name="date" type="date">
+                <span class="err-msg" data-ko="오늘 이후 날짜를 골라 주세요." data-en="Please pick today or later." data-vi="Vui lòng chọn từ hôm nay.">오늘 이후 날짜를 골라 주세요.</span>
+              </div>
+              <div class="field">
+                <label for="bk-time" data-ko="시간 *" data-en="Time *" data-vi="Giờ *">시간 *</label>
+                <select id="bk-time" name="time">
+                  <option value="" data-ko="시간 선택" data-en="Select time" data-vi="Chọn giờ">시간 선택</option>
+                  <option value="10:00">10:00</option>
+                  <option value="11:00">11:00</option>
+                  <option value="12:00">12:00</option>
+                  <option value="13:00">13:00</option>
+                  <option value="14:00">14:00</option>
+                  <option value="15:00">15:00</option>
+                  <option value="16:00">16:00</option>
+                  <option value="17:00">17:00</option>
+                  <option value="18:00">18:00</option>
+                  <option value="19:00">19:00</option>
+                  <option value="20:00">20:00</option>
+                  <option value="21:00">21:00</option>
+                  <option value="22:00">22:00</option>
+                </select>
+                <span class="err-msg" data-ko="시간을 골라 주세요." data-en="Please pick a time." data-vi="Vui lòng chọn giờ.">시간을 골라 주세요.</span>
+              </div>
+
+              <div class="field">
+                <label for="bk-guests" data-ko="인원 *" data-en="Guests *" data-vi="Số người *">인원 *</label>
+                <select id="bk-guests" name="guests">
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3">3</option>
+                  <option value="4">4</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="bk-room" data-ko="객실" data-en="Room" data-vi="Phòng">객실</label>
+                <select id="bk-room" name="room">
+                  <option value="" data-ko="상관없음" data-en="No preference" data-vi="Không yêu cầu">상관없음</option>
+                  <option value="single" data-ko="1인실" data-en="Single room" data-vi="Phòng đơn">1인실</option>
+                  <option value="couple" data-ko="커플룸" data-en="Couple room" data-vi="Phòng đôi">커플룸</option>
+                  <option value="family" data-ko="패밀리룸" data-en="Family room" data-vi="Phòng gia đình">패밀리룸</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="bk-name" data-ko="이름 *" data-en="Name *" data-vi="Họ tên *">이름 *</label>
+                <input id="bk-name" name="name" type="text" autocomplete="name"
+                       data-ph-ko="예약자 이름" data-ph-en="Name for the booking" data-ph-vi="Tên đặt lịch" placeholder="예약자 이름">
+                <span class="err-msg" data-ko="이름을 입력해 주세요." data-en="Please enter a name." data-vi="Vui lòng nhập họ tên.">이름을 입력해 주세요.</span>
+              </div>
+              <div class="field">
+                <label for="bk-contact" data-ko="연락처 *" data-en="Contact *" data-vi="Liên hệ *">연락처 *</label>
+                <input id="bk-contact" name="contact" type="text"
+                       data-ph-ko="전화번호 또는 Zalo / 카톡 ID" data-ph-en="Phone, Zalo or Kakao ID" data-ph-vi="SĐT hoặc Zalo / Kakao ID" placeholder="전화번호 또는 Zalo / 카톡 ID">
+                <span class="err-msg" data-ko="연락받으실 번호나 ID를 적어 주세요." data-en="Please add a phone or ID." data-vi="Vui lòng nhập số điện thoại hoặc ID.">연락받으실 번호나 ID를 적어 주세요.</span>
+              </div>
+
+              <div class="field">
+                <label for="bk-channel" data-ko="답장 받을 곳" data-en="Reply via" data-vi="Trả lời qua">답장 받을 곳</label>
+                <select id="bk-channel" name="channel">
+                  <option value="zalo" data-ko="Zalo" data-en="Zalo" data-vi="Zalo">Zalo</option>
+                  <option value="kakao" data-ko="카카오톡" data-en="KakaoTalk" data-vi="KakaoTalk">카카오톡</option>
+                  <option value="whatsapp" data-ko="WhatsApp" data-en="WhatsApp" data-vi="WhatsApp">WhatsApp</option>
+                  <option value="email" data-ko="이메일" data-en="Email" data-vi="Email">이메일</option>
+                </select>
+              </div>
+              <div class="field field--full">
+                <label for="bk-notes" data-ko="요청사항" data-en="Requests" data-vi="Yêu cầu">요청사항</label>
+                <textarea id="bk-notes" name="notes"
+                          data-ph-ko="임산부·알레르기·강도 조절 등 미리 알려 주세요." data-ph-en="Pregnancy, allergies, pressure preference — anything we should know." data-ph-vi="Mang thai, dị ứng, lực mạnh nhẹ — cho spa biết trước." placeholder="임산부·알레르기·강도 조절 등 미리 알려 주세요."></textarea>
+              </div>
+            </div>
+
+            <div class="btn-row" style="margin-top:20px">
+              <button class="btn btn--primary" type="submit" data-ko="예약 요청 보내기" data-en="Send booking request" data-vi="Gửi yêu cầu đặt lịch">예약 요청 보내기</button>
+              <button class="btn btn--ghost" type="button" id="bk-copy" data-ko="내용 복사" data-en="Copy details" data-vi="Sao chép">내용 복사</button>
+            </div>
+            <p class="form-note" data-ko="샘플 페이지입니다 — 실제 매장에서는 이 요청이 매장 Zalo·카카오톡·이메일로 바로 전달됩니다."
+               data-en="This is a sample page — on a live shop the request goes straight to the shop’s Zalo, KakaoTalk or email."
+               data-vi="Đây là trang mẫu — với spa thật, yêu cầu được gửi thẳng tới Zalo, KakaoTalk hoặc email của spa.">샘플 페이지입니다 — 실제 매장에서는 이 요청이 매장 Zalo·카카오톡·이메일로 바로 전달됩니다.</p>
+
+            <div class="confirm" id="bk-confirm">
+              <div class="ok"><span class="dot">✓</span><span data-ko="예약 요청이 만들어졌습니다" data-en="Booking request created" data-vi="Đã tạo yêu cầu đặt lịch">예약 요청이 만들어졌습니다</span></div>
+              <div class="code" id="bk-code">NAMU-DN-00000</div>
+              <dl class="summary">
+                <div class="row"><dt data-ko="이름" data-en="Name" data-vi="Họ tên">이름</dt><dd id="bks-name">—</dd></div>
+                <div class="row"><dt data-ko="코스" data-en="Course" data-vi="Liệu trình">코스</dt><dd id="bks-course">—</dd></div>
+                <div class="row"><dt data-ko="일시" data-en="Date &amp; time" data-vi="Ngày &amp; giờ">일시</dt><dd id="bks-when">—</dd></div>
+                <div class="row"><dt data-ko="인원 / 객실" data-en="Guests / room" data-vi="Số người / phòng">인원 / 객실</dt><dd id="bks-guests">—</dd></div>
+                <div class="row"><dt data-ko="연락처" data-en="Contact" data-vi="Liên hệ">연락처</dt><dd id="bks-contact">—</dd></div>
+                <div class="row" id="bk-note-row" style="display:none"><dt data-ko="요청사항" data-en="Requests" data-vi="Yêu cầu">요청사항</dt><dd id="bks-note">—</dd></div>
+                <div class="row total"><dt data-ko="예상 금액" data-en="Estimated total" data-vi="Tạm tính">예상 금액</dt><dd id="bks-total">—</dd></div>
+              </dl>
+              <div class="btn-row">
+                <a class="btn btn--primary" id="bk-email" href="mailto:booking@senbienspa.example" data-ko="이메일로 보내기" data-en="Send by email" data-vi="Gửi bằng email">이메일로 보내기</a>
+                <button class="btn btn--ghost" type="button" id="bk-zalo" data-ko="Zalo로 보내기" data-en="Send via Zalo" data-vi="Gửi qua Zalo">Zalo로 보내기</button>
+                <button class="btn btn--ghost" type="button" id="bk-kakao" data-ko="카카오톡으로 보내기" data-en="Send via KakaoTalk" data-vi="Gửi qua KakaoTalk">카카오톡으로 보내기</button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <aside class="sticky-card">
+          <div class="form-card" style="padding:26px">
+            <h3 style="margin:0 0 14px;font-size:18px" data-ko="바로 연락하셔도 됩니다" data-en="Or message us directly" data-vi="Hoặc nhắn trực tiếp">바로 연락하셔도 됩니다</h3>
+            <ul class="info-list">
+              <li><span class="ic">💬</span><span><b>Zalo</b>+84 90 000 0000 <em style="font-style:normal;color:var(--muted);font-size:12px" data-ko="(샘플 번호)" data-en="(sample)" data-vi="(số mẫu)">(샘플 번호)</em></span></li>
+              <li><span class="ic">💛</span><span><b data-ko="카카오톡 채널" data-en="KakaoTalk channel" data-vi="Kênh KakaoTalk">카카오톡 채널</b>@senbienspa <em style="font-style:normal;color:var(--muted);font-size:12px" data-ko="(샘플)" data-en="(sample)" data-vi="(mẫu)">(샘플)</em></span></li>
+              <li><span class="ic">🕙</span><span><b data-ko="영업시간" data-en="Hours" data-vi="Giờ mở cửa">영업시간</b><span data-ko="매일 10:00 – 23:00 (라스트 22:00)" data-en="Daily 10:00 – 23:00 (last booking 22:00)" data-vi="Hàng ngày 10:00 – 23:00 (nhận khách cuối 22:00)">매일 10:00 – 23:00 (라스트 22:00)</span></span></li>
+              <li><span class="ic">🎁</span><span><b data-ko="첫 방문" data-en="First visit" data-vi="Lần đầu">첫 방문</b><span data-ko="발 마사지 10분 무료 추가" data-en="10 extra minutes of foot massage" data-vi="Tặng thêm 10 phút massage chân">발 마사지 10분 무료 추가</span></span></li>
+            </ul>
+          </div>
+          <div class="sample-note" style="margin-top:14px" data-ko="이 페이지는 Namu가 만든 <b>샘플</b>입니다. 매장 이름·주소·번호는 모두 가상이며 실제 예약은 접수되지 않습니다."
+            data-en="This is a <b>sample</b> page built by Namu. The shop name, address and phone number are fictional; no real booking is taken."
+            data-vi="Đây là trang <b>mẫu</b> do Namu làm. Tên, địa chỉ và số điện thoại đều hư cấu; không nhận đặt lịch thật.">이 페이지는 Namu가 만든 <b>샘플</b>입니다. 매장 이름·주소·번호는 모두 가상이며 실제 예약은 접수되지 않습니다.</div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- INFO -->
+  <section class="section section--white" id="info">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-ko="위치 · 이용 안내" data-en="Finding us" data-vi="Vị trí">위치 · 이용 안내</span>
+        <h2 data-ko="미케 비치 끝, 큰길에서 한 블록" data-en="At the end of Mỹ Khê Beach, one block off the main road" data-vi="Cuối biển Mỹ Khê, cách đường lớn một dãy nhà">미케 비치 끝, 큰길에서 한 블록</h2>
+      </div>
+      <div class="info-grid">
+        <ul class="info-list">
+          <li><span class="ic">📍</span><span><b data-ko="주소" data-en="Address" data-vi="Địa chỉ">주소</b><span data-ko="12 Võ Nguyên Giáp, Phước Mỹ, Sơn Trà, Đà Nẵng (가상 주소)" data-en="12 Võ Nguyên Giáp, Phước Mỹ, Sơn Trà, Da Nang (fictional)" data-vi="12 Võ Nguyên Giáp, Phước Mỹ, Sơn Trà, Đà Nẵng (địa chỉ hư cấu)">12 Võ Nguyên Giáp, Phước Mỹ, Sơn Trà, Đà Nẵng (가상 주소)</span></span></li>
+          <li><span class="ic">🚶</span><span><b data-ko="찾아오는 길" data-en="Getting here" data-vi="Đường đến">찾아오는 길</b><span data-ko="미케 비치 북쪽 끝에서 도보 3분. 그랩·택시로 오시면 정문 앞에서 내리시면 됩니다." data-en="Three minutes on foot from the north end of Mỹ Khê Beach. By Grab or taxi, get off at the front door." data-vi="Đi bộ 3 phút từ đầu phía bắc biển Mỹ Khê. Đi Grab hoặc taxi, xuống ngay cửa chính.">미케 비치 북쪽 끝에서 도보 3분. 그랩·택시로 오시면 정문 앞에서 내리시면 됩니다.</span></span></li>
+          <li><span class="ic">🚐</span><span><b data-ko="호텔 픽업" data-en="Hotel pickup" data-vi="Đón tại khách sạn">호텔 픽업</b><span data-ko="3km 이내 호텔은 무료 픽업 (2인 이상, 예약 시 요청)" data-en="Free pickup within 3 km (two guests or more, ask when booking)" data-vi="Miễn phí đón trong 3 km (từ 2 khách, yêu cầu khi đặt)">3km 이내 호텔은 무료 픽업 (2인 이상, 예약 시 요청)</span></span></li>
+          <li><span class="ic">💳</span><span><b data-ko="결제" data-en="Payment" data-vi="Thanh toán">결제</b><span data-ko="카드·현금·QR 모두 가능. 요금은 이용 후 결제합니다." data-en="Card, cash or QR. You pay after the treatment." data-vi="Thẻ, tiền mặt hoặc QR. Thanh toán sau khi làm.">카드·현금·QR 모두 가능. 요금은 이용 후 결제합니다.</span></span></li>
+          <li><span class="ic">🕙</span><span><b data-ko="영업시간" data-en="Hours" data-vi="Giờ mở cửa">영업시간</b><span data-ko="매일 10:00 – 23:00 · 라스트 오더 22:00" data-en="Daily 10:00 – 23:00 · last booking 22:00" data-vi="Hàng ngày 10:00 – 23:00 · nhận cuối 22:00">매일 10:00 – 23:00 · 라스트 오더 22:00</span></span></li>
+        </ul>
+        <div class="map-placeholder">
+          <div class="pin"><span>📍</span><span data-ko="Sen Biển Spa · 미케 비치" data-en="Sen Biển Spa · Mỹ Khê" data-vi="Sen Biển Spa · Mỹ Khê">Sen Biển Spa · 미케 비치</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight section--sand">
+    <div class="wrap" style="text-align:center">
+      <p style="margin:0 0 16px;font-size:15px;color:var(--ink-2)" data-ko="이런 페이지를 우리 매장 것으로 만들 수 있습니다." data-en="This page can be built for your shop." data-vi="Trang như thế này có thể làm cho spa của bạn.">이런 페이지를 우리 매장 것으로 만들 수 있습니다.</p>
+      <a class="btn btn--primary" href="index.html#contact" data-ko="Namu에 제작 문의하기" data-en="Ask Namu to build one" data-vi="Liên hệ Namu để làm trang">Namu에 제작 문의하기</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="shop-footer">
+  <div class="wrap">
+    <div>
+      <strong>Sen Biển Spa</strong>
+      <span data-ko="12 Võ Nguyên Giáp, Sơn Trà, Đà Nẵng · 가상 매장" data-en="12 Võ Nguyên Giáp, Sơn Trà, Da Nang · fictional shop" data-vi="12 Võ Nguyên Giáp, Sơn Trà, Đà Nẵng · spa hư cấu">12 Võ Nguyên Giáp, Sơn Trà, Đà Nẵng · 가상 매장</span>
+    </div>
+    <div>
+      <a href="index.html" data-ko="← Namu 예약 페이지 제작" data-en="← Namu booking pages" data-vi="← Trang đặt lịch của Namu">← Namu 예약 페이지 제작</a>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/booking.js"></script>
+</body>
+</html>

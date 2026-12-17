@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-ko="Namu — 다낭·하노이 스파 예약 페이지, 48시간 제작" data-en="Namu — Booking pages for Da Nang &amp; Hanoi spas, built in 48 hours" data-vi="Namu — Trang đặt lịch cho spa Đà Nẵng &amp; Hà Nội, hoàn thành trong 48 giờ">Namu — 다낭·하노이 스파 예약 페이지, 48시간 제작</title>
+<meta name="description" content="다낭·하노이 스파·마사지·투어 매장을 위한 한/영/베 3개국어 모바일 예약 페이지. 48시간 납품, 월 유지비 0원, Namu 상단 추천 3개월 포함. $290 / 7,500,000₫ / 약 40만 원.">
+<meta property="og:title" content="Namu — 스파 예약 페이지, 48시간 제작">
+<meta property="og:description" content="한/영/베 3개국어 모바일 예약 페이지 + Namu 상단 추천 3개월. $290 / 7,500,000₫ / 약 40만 원.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0B2A22">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D9E75'/%3E%3Cpath d='M16 8c4 3 6 6 6 9a6 6 0 1 1-12 0c0-3 2-6 6-9z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800;900&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/spa.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./index.html">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1D9E75"/><path d="M16 7c4.2 3.2 6.3 6.3 6.3 9.3A6.3 6.3 0 0 1 16 22.6a6.3 6.3 0 0 1-6.3-6.3C9.7 13.3 11.8 10.2 16 7z" fill="#fff"/><path d="M16 22.6V27" stroke="#0B2A22" stroke-width="1.4" stroke-linecap="round"/></svg>
+      <span data-ko="namu" data-en="namu" data-vi="namu">namu</span>
+      <small>spa web</small>
+    </a>
+    <nav class="nav">
+      <a href="#package" data-ko="패키지" data-en="Package" data-vi="Gói">패키지</a>
+      <a href="#samples" data-ko="샘플 2종" data-en="Samples" data-vi="Mẫu">샘플 2종</a>
+      <a href="#process" data-ko="진행 순서" data-en="Process" data-vi="Quy trình">진행 순서</a>
+      <a href="#faq" data-ko="자주 묻는 질문" data-en="FAQ" data-vi="Hỏi đáp">자주 묻는 질문</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang-btn="ko" aria-pressed="true">KO</button>
+        <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+        <button type="button" data-lang-btn="vi" aria-pressed="false">VI</button>
+      </div>
+      <a class="btn btn--primary btn--sm" href="#contact" data-ko="상담" data-en="Contact" data-vi="Liên hệ">상담</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">NAMU · ĐÀ NẴNG &amp; HÀ NỘI</span>
+          <h1 data-ko="한국인 고객이 검색한 뒤<br><em>예약할 수 있는 페이지</em>,<br>48시간이면 생깁니다."
+              data-en="A page your Korean guests can<br><em>actually book on</em> —<br>live in 48 hours."
+              data-vi="Trang mà khách Hàn Quốc có thể<br><em>đặt lịch ngay</em> —<br>hoàn thành trong 48 giờ.">한국인 고객이 검색한 뒤<br><em>예약할 수 있는 페이지</em>,<br>48시간이면 생깁니다.</h1>
+          <p class="lead" data-ko="다낭·하노이의 스파·마사지·투어 매장을 위한 한국어·영어·베트남어 모바일 예약 페이지. Namu가 직접 만들고, 3개월 동안 Namu 추천 상단에 올려 드립니다."
+             data-en="A mobile booking page in Korean, English and Vietnamese for spas, massage shops and tour desks in Da Nang and Hanoi. Namu builds it, then places it at the top of Namu recommendations for three months."
+             data-vi="Trang đặt lịch di động bằng tiếng Hàn, tiếng Anh và tiếng Việt cho spa, massage và tour tại Đà Nẵng và Hà Nội. Namu trực tiếp làm, rồi đưa lên vị trí đề xuất hàng đầu trong 3 tháng.">다낭·하노이의 스파·마사지·투어 매장을 위한 한국어·영어·베트남어 모바일 예약 페이지. Namu가 직접 만들고, 3개월 동안 Namu 추천 상단에 올려 드립니다.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="#samples" data-ko="샘플 2종 직접 보기" data-en="See the two samples" data-vi="Xem 2 trang mẫu">샘플 2종 직접 보기</a>
+            <a class="btn btn--ghost" href="#contact" data-ko="상담하기 (10분)" data-en="Talk to us (10 min)" data-vi="Liên hệ (10 phút)">상담하기 (10분)</a>
+          </div>
+          <ul class="trust">
+            <li data-ko="48시간 납품" data-en="48-hour delivery" data-vi="Giao trong 48 giờ">48시간 납품</li>
+            <li data-ko="한·영·베 3개국어" data-en="KO · EN · VI" data-vi="Hàn · Anh · Việt">한·영·베 3개국어</li>
+            <li data-ko="월 유지비 0원" data-en="0 monthly fee" data-vi="Không phí duy trì">월 유지비 0원</li>
+            <li data-ko="Namu 상단 추천 3개월" data-en="3 months on top of Namu" data-vi="3 tháng ưu tiên trên Namu">Namu 상단 추천 3개월</li>
+          </ul>
+        </div>
+
+        <aside class="price-card">
+          <span class="tag" data-ko="패키지 · 1회 결제" data-en="Package · one-time" data-vi="Gói · thanh toán 1 lần">패키지 · 1회 결제</span>
+          <h3 data-ko="예약 페이지 + Namu 상단 추천 3개월" data-en="Booking page + 3 months at the top of Namu" data-vi="Trang đặt lịch + 3 tháng ưu tiên trên Namu">예약 페이지 + Namu 상단 추천 3개월</h3>
+          <p class="price-note" data-ko="매장 1곳 기준 · 48시간 납품 · 월 유지비 0원" data-en="Per shop · delivered in 48 hours · no monthly fee" data-vi="Mỗi spa · giao trong 48 giờ · không phí duy trì">매장 1곳 기준 · 48시간 납품 · 월 유지비 0원</p>
+
+          <div class="cur-switch" role="group" aria-label="Currency">
+            <button type="button" data-cur="usd" aria-pressed="true">USD</button>
+            <button type="button" data-cur="vnd" aria-pressed="false">VND</button>
+            <button type="button" data-cur="krw" aria-pressed="false">KRW</button>
+          </div>
+
+          <div class="price-big"><span id="price-value">290</span><span class="cur" id="price-cur">$</span></div>
+          <div class="price-alt">
+            <span data-ko="$290 USD" data-en="$290 USD" data-vi="$290 USD">$290 USD</span>
+            <span data-ko="7.500.000₫ VND" data-en="7,500,000₫ VND" data-vi="7.500.000₫ VND">7.500.000₫ VND</span>
+            <span data-ko="약 40만 원" data-en="≈ KRW 400,000" data-vi="≈ 400.000 KRW">약 40만 원</span>
+          </div>
+
+          <ul class="price-list">
+            <li data-ko="3개국어(한·영·베) 모바일 예약 페이지 1식" data-en="One mobile booking page in three languages" data-vi="Một trang đặt lịch di động 3 ngôn ngữ">3개국어(한·영·베) 모바일 예약 페이지 1식</li>
+            <li data-ko="코스 가격·소요시간 표 + 예약 폼 + 카카오톡·Zalo 버튼" data-en="Course price &amp; duration table, booking form, KakaoTalk &amp; Zalo buttons" data-vi="Bảng giá &amp; thời lượng, form đặt lịch, nút KakaoTalk &amp; Zalo">코스 가격·소요시간 표 + 예약 폼 + 카카오톡·Zalo 버튼</li>
+            <li data-ko="Namu 추천 상단 노출 3개월" data-en="Three months at the top of Namu recommendations" data-vi="3 tháng ở vị trí đề xuất hàng đầu của Namu">Namu 추천 상단 노출 3개월</li>
+            <li data-ko="수정 2회 무료 · 호스팅 무료 · 월 유지비 0원" data-en="Two free revisions · free hosting · 0 monthly fee" data-vi="2 lần chỉnh sửa miễn phí · hosting miễn phí · không phí duy trì">수정 2회 무료 · 호스팅 무료 · 월 유지비 0원</li>
+          </ul>
+
+          <a class="btn btn--dark btn--block" href="#contact" data-ko="이 패키지로 문의하기" data-en="Enquire about this package" data-vi="Liên hệ về gói này">이 패키지로 문의하기</a>
+          <p class="price-foot" data-ko="VAT 포함 · 착수 전 취소 시 전액 환불" data-en="VAT included · full refund before work starts" data-vi="Đã gồm VAT · hoàn tiền 100% trước khi bắt đầu">VAT 포함 · 착수 전 취소 시 전액 환불</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section class="section section--cream" id="why">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-ko="왜 필요한가" data-en="Why it matters" data-vi="Vì sao cần">왜 필요한가</span>
+        <h2 data-ko="예약은 이미 검색에서 시작됩니다.<br>페이지가 없으면 그 자리에서 끝납니다."
+            data-en="The booking already starts in search.<br>Without a page, it ends right there."
+            data-vi="Việc đặt lịch bắt đầu từ tìm kiếm.<br>Không có trang, câu chuyện dừng ở đó.">예약은 이미 검색에서 시작됩니다.<br>페이지가 없으면 그 자리에서 끝납니다.</h2>
+        <p data-ko="다낭·하노이를 찾는 한국인 고객은 출발 전에 이름·가격·후기를 확인하고 미리 예약합니다. 그때 보여 줄 페이지가 없으면 매장은 목록에서 한 번 스쳐 지나갑니다."
+           data-en="Korean travellers look up the name, the price and the reviews before they fly, and book ahead. With no page to land on, your shop is one line they scroll past."
+           data-vi="Khách Hàn Quốc tìm tên, giá và đánh giá trước chuyến đi rồi đặt trước. Không có trang để xem, spa chỉ là một dòng họ lướt qua.">다낭·하노이를 찾는 한국인 고객은 출발 전에 이름·가격·후기를 확인하고 미리 예약합니다. 그때 보여 줄 페이지가 없으면 매장은 목록에서 한 번 스쳐 지나갑니다.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="num">01</div>
+          <h3 data-ko="검색은 되는데, 들어갈 페이지가 없습니다" data-en="You are searchable, but there is nowhere to land" data-vi="Có tên trên tìm kiếm, nhưng không có trang để vào">검색은 되는데, 들어갈 페이지가 없습니다</h3>
+          <p data-ko="구글·네이버에 상호는 있어도 가격과 코스를 볼 페이지가 없습니다. 고객은 다음 매장을 누릅니다."
+             data-en="Your name shows up, but there is no page with your prices and courses. So they tap the next shop."
+             data-vi="Tên spa có trên Google, nhưng không có trang xem giá và liệu trình. Khách bấm sang spa tiếp theo.">구글·네이버에 상호는 있어도 가격과 코스를 볼 페이지가 없습니다. 고객은 다음 매장을 누릅니다.</p>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3 data-ko="Zalo·페이스북만으로는 부족합니다" data-en="Zalo and Facebook are not enough" data-vi="Chỉ Zalo và Facebook là chưa đủ">Zalo·페이스북만으로는 부족합니다</h3>
+          <p data-ko="한국 고객은 예약 전에 한국어로 가격과 코스를 확인하고 싶어 합니다. 베트남어 게시물만으로는 결정이 늦어집니다."
+             data-en="Korean guests want to read the price and the course in Korean before they commit. Vietnamese-only posts slow that decision down."
+             data-vi="Khách Hàn muốn đọc giá và liệu trình bằng tiếng Hàn trước khi quyết định. Bài viết chỉ tiếng Việt khiến họ chần chừ.">한국 고객은 예약 전에 한국어로 가격과 코스를 확인하고 싶어 합니다. 베트남어 게시물만으로는 결정이 늦어집니다.</p>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3 data-ko="카톡·전화 예약은 흘러가고, 기록이 남지 않습니다" data-en="Chat and phone bookings slip away unrecorded" data-vi="Đặt qua chat và điện thoại trôi mất, không lưu lại">카톡·전화 예약은 흘러가고, 기록이 남지 않습니다</h3>
+          <p data-ko="시간·코스·인원을 매번 다시 묻습니다. 노쇼가 생겨도 원인을 볼 자료가 없습니다."
+             data-en="You ask the time, the course and the headcount again every time. When a guest no-shows, there is nothing to look back at."
+             data-vi="Lần nào cũng phải hỏi lại giờ, liệu trình, số người. Khách không đến cũng không có dữ liệu để xem lại.">시간·코스·인원을 매번 다시 묻습니다. 노쇼가 생겨도 원인을 볼 자료가 없습니다.</p>
+        </article>
+        <article class="card">
+          <div class="num">04</div>
+          <h3 data-ko="정리된 가격표 하나가 신뢰를 만듭니다" data-en="One tidy price table builds the trust" data-vi="Một bảng giá gọn gàng tạo niềm tin">정리된 가격표 하나가 신뢰를 만듭니다</h3>
+          <p data-ko="코스와 소요시간이 한 표에 정리되면 가격 문의가 줄고, 예약 확정률이 올라갑니다."
+             data-en="When courses and durations sit in one table, price questions drop and more enquiries turn into bookings."
+             data-vi="Khi liệu trình và thời lượng nằm gọn trong một bảng, câu hỏi về giá giảm và tỉ lệ chốt lịch tăng.">코스와 소요시간이 한 표에 정리되면 가격 문의가 줄고, 예약 확정률이 올라갑니다.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PACKAGE -->
+  <section class="section section--white" id="package">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-ko="패키지" data-en="The package" data-vi="Gói dịch vụ">패키지</span>
+        <h2 data-ko="한 번 만들면 계속 쓰는 예약 페이지" data-en="A booking page you build once and keep using" data-vi="Trang đặt lịch làm một lần, dùng lâu dài">한 번 만들면 계속 쓰는 예약 페이지</h2>
+        <p data-ko="매장 정보·사진·가격표만 주시면, Namu가 모바일 화면에 맞춰 3개국어로 제작합니다. 매달 내는 비용은 없습니다."
+           data-en="Send us your shop details, photos and price list. Namu builds it for mobile in three languages, with nothing to pay each month."
+           data-vi="Chỉ cần thông tin spa, ảnh và bảng giá. Namu làm bản di động 3 ngôn ngữ, không có phí hàng tháng.">매장 정보·사진·가격표만 주시면, Namu가 모바일 화면에 맞춰 3개국어로 제작합니다. 매달 내는 비용은 없습니다.</p>
+      </div>
+
+      <div class="package-grid">
+        <ul class="include-list">
+          <li><span class="ic">✓</span><span data-ko="<b>모바일 우선 예약 페이지 1식</b> — 한국어·영어·베트남어 전환 버튼 포함"
+            data-en="<b>One mobile-first booking page</b> — with the Korean / English / Vietnamese switch"
+            data-vi="<b>Một trang đặt lịch ưu tiên di động</b> — có nút chuyển Hàn / Anh / Việt"><b>모바일 우선 예약 페이지 1식</b> — 한국어·영어·베트남어 전환 버튼 포함</span></li>
+          <li><span class="ic">✓</span><span data-ko="<b>코스 가격·소요시간 표</b> — VND 기준, 원화·달러 참고 금액 병기"
+            data-en="<b>Course price and duration table</b> — VND first, KRW and USD alongside"
+            data-vi="<b>Bảng giá và thời lượng</b> — giá VND, kèm quy đổi KRW và USD"><b>코스 가격·소요시간 표</b> — VND 기준, 원화·달러 참고 금액 병기</span></li>
+          <li><span class="ic">✓</span><span data-ko="<b>객실 안내</b> — 1인실·커플룸·패밀리룸과 사진 배치"
+            data-en="<b>Room guide</b> — single, couple and family rooms with your photos"
+            data-vi="<b>Giới thiệu phòng</b> — phòng đơn, phòng đôi, phòng gia đình kèm ảnh"><b>객실 안내</b> — 1인실·커플룸·패밀리룸과 사진 배치</span></li>
+          <li><span class="ic">✓</span><span data-ko="<b>예약 폼</b> — 날짜·시간·코스·인원·연락처, 제출하면 예약번호가 만들어집니다"
+            data-en="<b>Booking form</b> — date, time, course, guests, contact; a booking reference is created on submit"
+            data-vi="<b>Form đặt lịch</b> — ngày, giờ, liệu trình, số người, liên hệ; tạo mã đặt lịch khi gửi"><b>예약 폼</b> — 날짜·시간·코스·인원·연락처, 제출하면 예약번호가 만들어집니다</span></li>
+          <li><span class="ic">✓</span><span data-ko="<b>카카오톡·Zalo 버튼</b> — 손님이 원래 쓰던 채널 그대로 연결"
+            data-en="<b>KakaoTalk and Zalo buttons</b> — connected to the channels your guests already use"
+            data-vi="<b>Nút KakaoTalk và Zalo</b> — kết nối đúng kênh khách đang dùng"><b>카카오톡·Zalo 버튼</b> — 손님이 원래 쓰던 채널 그대로 연결</span></li>
+          <li><span class="ic">✓</span><span data-ko="<b>위치·영업시간·픽업 안내</b> — 지도 버튼과 호텔 픽업 안내 영역"
+            data-en="<b>Location, hours and pickup</b> — map button and a hotel-pickup section"
+            data-vi="<b>Vị trí, giờ mở cửa, đưa đón</b> — nút bản đồ và mục đón tại khách sạn"><b>위치·영업시간·픽업 안내</b> — 지도 버튼과 호텔 픽업 안내 영역</span></li>
+          <li><span class="ic">✓</span><span data-ko="<b>기본 검색 설정(SEO)</b> — 한국어 제목·설명·공유 미리보기"
+            data-en="<b>Basic SEO</b> — Korean title, description and share preview"
+            data-vi="<b>SEO cơ bản</b> — tiêu đề, mô tả, ảnh xem trước khi chia sẻ"><b>기본 검색 설정(SEO)</b> — 한국어 제목·설명·공유 미리보기</span></li>
+          <li><span class="ic">✓</span><span data-ko="<b>매장 명의 페이지</b> — 브랜드명만 표기, 담당자 개인정보 노출 없음"
+            data-en="<b>In the shop’s name</b> — brand only, no staff personal details published"
+            data-vi="<b>Đứng tên spa</b> — chỉ tên thương hiệu, không công khai thông tin cá nhân"><b>매장 명의 페이지</b> — 브랜드명만 표기, 담당자 개인정보 노출 없음</span></li>
+          <li><span class="ic">✓</span><span data-ko="<b>수정 2회 무료</b> — 가격·문구·사진 교체"
+            data-en="<b>Two free revisions</b> — prices, copy and photos"
+            data-vi="<b>2 lần chỉnh sửa miễn phí</b> — giá, nội dung, ảnh"><b>수정 2회 무료</b> — 가격·문구·사진 교체</span></li>
+          <li><span class="ic">✓</span><span data-ko="<b>Namu 상단 추천 3개월</b> — 제휴 매장 우선 노출"
+            data-en="<b>Three months at the top of Namu</b> — partner shops shown first"
+            data-vi="<b>3 tháng ưu tiên trên Namu</b> — spa đối tác được hiển thị trước"><b>Namu 상단 추천 3개월</b> — 제휴 매장 우선 노출</span></li>
+        </ul>
+
+        <div class="sticky-card">
+          <div class="muted-box">
+            <h4 data-ko="포함되지 않는 것" data-en="Not included" data-vi="Không bao gồm">포함되지 않는 것</h4>
+            <ul>
+              <li data-ko="새 도메인 구입비(연 $10~15, 실비)" data-en="New domain purchase (about $10–15 a year, at cost)" data-vi="Mua tên miền mới (khoảng 10–15 USD/năm, giá gốc)">새 도메인 구입비(연 $10~15, 실비)</li>
+              <li data-ko="온라인 카드 결제 연동(필요하면 별도 견적)" data-en="Online card payment integration (quoted separately if needed)" data-vi="Tích hợp thanh toán thẻ (báo giá riêng nếu cần)">온라인 카드 결제 연동(필요하면 별도 견적)</li>
+              <li data-ko="사진 촬영·모델 섭외" data-en="Photo shoots or models" data-vi="Chụp ảnh, thuê người mẫu">사진 촬영·모델 섭외</li>
+            </ul>
+          </div>
+          <div class="muted-box" style="margin-top:14px">
+            <h4 data-ko="일정" data-en="Timeline" data-vi="Tiến độ">일정</h4>
+            <ul>
+              <li data-ko="자료 수령 후 48시간 안에 링크 오픈" data-en="Link live within 48 hours of receiving your material" data-vi="Có link trong 48 giờ sau khi nhận tài liệu">자료 수령 후 48시간 안에 링크 오픈</li>
+              <li data-ko="수정까지 포함해 보통 3일" data-en="Usually three days including revisions" data-vi="Thường 3 ngày, đã gồm chỉnh sửa">수정까지 포함해 보통 3일</li>
+              <li data-ko="Namu 추천 노출은 오픈과 동시에 시작" data-en="Namu placement starts the day it goes live" data-vi="Ưu tiên trên Namu bắt đầu ngay khi mở">Namu 추천 노출은 오픈과 동시에 시작</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NAMU PLACEMENT -->
+  <section class="section section--sand" id="placement">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-ko="Namu 상단 추천 3개월" data-en="Three months on top of Namu" data-vi="3 tháng ưu tiên trên Namu">Namu 상단 추천 3개월</span>
+        <h2 data-ko="만들어 두고, 손님이 실제로 보는 자리에 올려 둡니다." data-en="Built, then put where guests actually look." data-vi="Làm xong, đặt ngay nơi khách thực sự nhìn.">만들어 두고, 손님이 실제로 보는 자리에 올려 둡니다.</h2>
+        <p data-ko="Namu는 다낭·하노이 71개 매장과 함께 운영하는 예약 플랫폼입니다. 제작한 페이지를 Namu 추천 영역 상단에 3개월 노출하고, 들어온 예약 요청을 매장 채널로 바로 전달합니다."
+           data-en="Namu is a booking platform working with 71 shops across Da Nang and Hanoi. We place your new page at the top of Namu recommendations for three months and pass each booking request straight to your channel."
+           data-vi="Namu là nền tảng đặt lịch đang làm việc với 71 spa tại Đà Nẵng và Hà Nội. Trang mới của bạn được đặt ở vị trí đề xuất hàng đầu trong 3 tháng, và mọi yêu cầu đặt lịch được gửi thẳng tới kênh của spa.">Namu는 다낭·하노이 71개 매장과 함께 운영하는 예약 플랫폼입니다. 제작한 페이지를 Namu 추천 영역 상단에 3개월 노출하고, 들어온 예약 요청을 매장 채널로 바로 전달합니다.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="num">01</div>
+          <h3 data-ko="추천 영역 상단 노출" data-en="Top of the recommendations" data-vi="Đầu mục đề xuất">추천 영역 상단 노출</h3>
+          <p data-ko="Namu 앱과 웹의 추천 목록에서 상위에 노출됩니다. 광고비는 따로 없습니다."
+             data-en="Your shop appears near the top of the Namu app and web recommendations, with no extra ad spend."
+             data-vi="Spa hiển thị gần đầu danh sách đề xuất trên app và web Namu, không phát sinh chi phí quảng cáo.">Namu 앱과 웹의 추천 목록에서 상위에 노출됩니다. 광고비는 따로 없습니다.</p>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3 data-ko="예약 요청 우선 안내" data-en="Booking requests passed first" data-vi="Ưu tiên chuyển yêu cầu đặt lịch">예약 요청 우선 안내</h3>
+          <p data-ko="한국인 고객의 예약 요청을 매장 Zalo·카카오톡·Namu Owner 앱으로 바로 전달합니다."
+             data-en="Requests from Korean guests reach your Zalo, KakaoTalk or the Namu Owner app right away."
+             data-vi="Yêu cầu từ khách Hàn được gửi ngay tới Zalo, KakaoTalk hoặc app Namu Owner của spa.">한국인 고객의 예약 요청을 매장 Zalo·카카오톡·Namu Owner 앱으로 바로 전달합니다.</p>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3 data-ko="3개월 뒤 자동 연장 없음" data-en="No auto-renewal after three months" data-vi="Sau 3 tháng không tự gia hạn">3개월 뒤 자동 연장 없음</h3>
+          <p data-ko="계속할지는 그때 결정하시면 됩니다. 자동 결제는 걸리지 않습니다."
+             data-en="You decide then. Nothing is charged automatically."
+             data-vi="Bạn quyết định vào lúc đó. Không có khoản tự động trừ tiền.">계속할지는 그때 결정하시면 됩니다. 자동 결제는 걸리지 않습니다.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAMPLES -->
+  <section class="section section--white" id="samples">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-ko="샘플 2종" data-en="Two samples" data-vi="Hai trang mẫu">샘플 2종</span>
+        <h2 data-ko="지금 눌러서 확인하세요.<br>언어 전환과 예약 폼이 실제로 작동합니다."
+            data-en="Open them and try.<br>The language switch and the booking form really work."
+            data-vi="Mở và thử ngay.<br>Nút đổi ngôn ngữ và form đặt lịch hoạt động thật.">지금 눌러서 확인하세요.<br>언어 전환과 예약 폼이 실제로 작동합니다.</h2>
+        <p data-ko="아래 두 곳은 판매용으로 만든 가상 매장입니다. 실제 매장 이름·사진·가격으로 같은 구조를 제작합니다."
+           data-en="Both shops below are fictional, made for this offer. Your shop gets the same structure with your name, photos and prices."
+           data-vi="Hai spa dưới đây là ví dụ hư cấu cho bản chào hàng. Spa của bạn sẽ có cấu trúc tương tự với tên, ảnh và giá thật.">아래 두 곳은 판매용으로 만든 가상 매장입니다. 실제 매장 이름·사진·가격으로 같은 구조를 제작합니다.</p>
+      </div>
+
+      <div class="demo-grid">
+        <a class="demo-card" href="demo-danang-spa.html">
+          <div class="demo-thumb danang">
+            <div class="thumb-label">
+              <div class="city" data-ko="ĐÀ NẴNG · 미케 비치" data-en="ĐÀ NẴNG · MỸ KHÊ" data-vi="ĐÀ NẴNG · MỸ KHÊ">ĐÀ NẴNG · 미케 비치</div>
+              <div class="name">Sen Biển Spa</div>
+            </div>
+          </div>
+          <div class="demo-body">
+            <h3 data-ko="다낭 스파 샘플 — 코스·객실·예약" data-en="Da Nang spa sample — courses, rooms, booking" data-vi="Mẫu spa Đà Nẵng — liệu trình, phòng, đặt lịch">다낭 스파 샘플 — 코스·객실·예약</h3>
+            <p data-ko="코스별 가격·소요시간표, 1인실·커플룸·패밀리룸 안내, 카카오톡·Zalo·예약 폼이 한 페이지에 들어 있습니다."
+               data-en="Price and duration table by course, single / couple / family rooms, plus KakaoTalk, Zalo and a working booking form on one page."
+               data-vi="Bảng giá và thời lượng từng liệu trình, phòng đơn / đôi / gia đình, cùng KakaoTalk, Zalo và form đặt lịch hoạt động trên một trang.">코스별 가격·소요시간표, 1인실·커플룸·패밀리룸 안내, 카카오톡·Zalo·예약 폼이 한 페이지에 들어 있습니다.</p>
+            <div class="chips">
+              <span class="chip" data-ko="한/영/베 전환" data-en="KO/EN/VI switch" data-vi="Chuyển Hàn/Anh/Việt">한/영/베 전환</span>
+              <span class="chip" data-ko="예약 폼 작동" data-en="Working form" data-vi="Form hoạt động">예약 폼 작동</span>
+              <span class="chip chip--gold" data-ko="샘플 열기 →" data-en="Open sample →" data-vi="Mở trang mẫu →">샘플 열기 →</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="demo-card" href="demo-hanoi-tour.html">
+          <div class="demo-thumb hanoi">
+            <div class="thumb-label">
+              <div class="city" data-ko="HÀ NỘI · 호안끼엠" data-en="HÀ NỘI · HOÀN KIẾM" data-vi="HÀ NỘI · HOÀN KIẾM">HÀ NỘI · 호안끼엠</div>
+              <div class="name">Lotus Lake Spa &amp; Tour</div>
+            </div>
+          </div>
+          <div class="demo-body">
+            <h3 data-ko="하노이 스파·투어 샘플 — 픽업·예약" data-en="Hanoi spa &amp; tour sample — pickup and booking" data-vi="Mẫu spa &amp; tour Hà Nội — đưa đón và đặt lịch">하노이 스파·투어 샘플 — 픽업·예약</h3>
+            <p data-ko="스파 코스와 하롱베이·닌빈 투어를 함께 파는 매장용 구성. 호텔 픽업·드롭 안내와 예약 폼이 들어 있습니다."
+               data-en="For shops selling spa courses together with Hạ Long Bay or Ninh Bình tours — hotel pickup and drop-off notes plus a working booking form."
+               data-vi="Dành cho spa bán kèm tour Vịnh Hạ Long hoặc Ninh Bình — có hướng dẫn đưa đón tại khách sạn và form đặt lịch hoạt động.">스파 코스와 하롱베이·닌빈 투어를 함께 파는 매장용 구성. 호텔 픽업·드롭 안내와 예약 폼이 들어 있습니다.</p>
+            <div class="chips">
+              <span class="chip" data-ko="한/영/베 전환" data-en="KO/EN/VI switch" data-vi="Chuyển Hàn/Anh/Việt">한/영/베 전환</span>
+              <span class="chip" data-ko="픽업 안내" data-en="Pickup info" data-vi="Thông tin đưa đón">픽업 안내</span>
+              <span class="chip chip--gold" data-ko="샘플 열기 →" data-en="Open sample →" data-vi="Mở trang mẫu →">샘플 열기 →</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section section--cream" id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-ko="진행 순서" data-en="How it works" data-vi="Quy trình">진행 순서</span>
+        <h2 data-ko="문의에서 오픈까지, 보통 3일" data-en="From enquiry to live, usually three days" data-vi="Từ liên hệ đến khi mở, thường 3 ngày">문의에서 오픈까지, 보통 3일</h2>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3 data-ko="문의 (10분)" data-en="Enquire (10 min)" data-vi="Liên hệ (10 phút)">문의 (10분)</h3>
+          <p data-ko="카카오톡·Zalo·이메일로 매장 이름과 연락처만 보내 주세요."
+             data-en="Send your shop name and a contact by KakaoTalk, Zalo or email."
+             data-vi="Gửi tên spa và thông tin liên hệ qua KakaoTalk, Zalo hoặc email.">카카오톡·Zalo·이메일로 매장 이름과 연락처만 보내 주세요.</p>
+        </li>
+        <li>
+          <h3 data-ko="자료 전달" data-en="Send your material" data-vi="Gửi tài liệu">자료 전달</h3>
+          <p data-ko="가격표·사진·영업시간·픽업 규칙을 보내 주시면 견본을 잡습니다."
+             data-en="Your price list, photos, opening hours and pickup rules — that is all we need to start."
+             data-vi="Bảng giá, ảnh, giờ mở cửa và quy định đưa đón là đủ để bắt đầu.">가격표·사진·영업시간·픽업 규칙을 보내 주시면 견본을 잡습니다.</p>
+        </li>
+        <li>
+          <h3 data-ko="48시간 제작" data-en="48 hours to build" data-vi="48 giờ để làm">48시간 제작</h3>
+          <p data-ko="모바일 화면으로 만들어 링크를 보내 드립니다. 수정 2회가 포함됩니다."
+             data-en="We build it for mobile and send you the link, with two revisions included."
+             data-vi="Chúng tôi làm bản di động và gửi link, kèm 2 lần chỉnh sửa.">모바일 화면으로 만들어 링크를 보내 드립니다. 수정 2회가 포함됩니다.</p>
+        </li>
+        <li>
+          <h3 data-ko="오픈 + 추천 노출" data-en="Live, then placed" data-vi="Mở trang và ưu tiên">오픈 + 추천 노출</h3>
+          <p data-ko="매장 도메인에 연결하고, 같은 날 Namu 추천 노출을 시작합니다."
+             data-en="We connect your domain and start the Namu placement the same day."
+             data-vi="Kết nối tên miền của spa và bắt đầu ưu tiên trên Namu ngay hôm đó.">매장 도메인에 연결하고, 같은 날 Namu 추천 노출을 시작합니다.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--white" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-ko="자주 묻는 질문" data-en="FAQ" data-vi="Câu hỏi thường gặp">자주 묻는 질문</span>
+        <h2 data-ko="결정 전에 확인하실 것들" data-en="What owners ask before deciding" data-vi="Những điều chủ spa hỏi trước khi quyết định">결정 전에 확인하실 것들</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary data-ko="정말 48시간에 되나요?" data-en="Is 48 hours realistic?" data-vi="48 giờ có thật không?">정말 48시간에 되나요?</summary>
+          <div class="a" data-ko="가격표·사진이 준비된 경우 48시간 안에 첫 링크를 보내 드립니다. 사진이 없거나 가격표가 정리되지 않았으면 2~3일이 더 걸릴 수 있고, 그때는 일정을 먼저 알려 드립니다."
+            data-en="If your price list and photos are ready, the first link reaches you within 48 hours. Without photos, or with a price list that still needs sorting, it can take two or three days more — we tell you the date up front."
+            data-vi="Nếu đã có bảng giá và ảnh, link đầu tiên đến trong 48 giờ. Nếu chưa có ảnh hoặc bảng giá còn lộn xộn, có thể thêm 2–3 ngày — chúng tôi báo trước.">가격표·사진이 준비된 경우 48시간 안에 첫 링크를 보내 드립니다. 사진이 없거나 가격표가 정리되지 않았으면 2~3일이 더 걸릴 수 있고, 그때는 일정을 먼저 알려 드립니다.</div>
+        </details>
+        <details>
+          <summary data-ko="베트남어는 누가 확인하나요?" data-en="Who checks the Vietnamese?" data-vi="Ai kiểm tra tiếng Việt?">베트남어는 누가 확인하나요?</summary>
+          <div class="a" data-ko="번역과 작성은 Namu가 하고, 오픈 전에 매장에서 마지막으로 한 번 읽어 주시면 됩니다. 코스 이름은 매장에서 쓰는 표현을 그대로 살립니다."
+            data-en="Namu writes and translates it; you read it once before it goes live. Course names keep the wording your shop actually uses."
+            data-vi="Namu viết và dịch; spa đọc lại một lần trước khi mở. Tên liệu trình giữ đúng cách spa vẫn gọi.">번역과 작성은 Namu가 하고, 오픈 전에 매장에서 마지막으로 한 번 읽어 주시면 됩니다. 코스 이름은 매장에서 쓰는 표현을 그대로 살립니다.</div>
+        </details>
+        <details>
+          <summary data-ko="월 유지비가 정말 0원인가요?" data-en="Is the monthly fee really zero?" data-vi="Phí duy trì có thật là 0?">월 유지비가 정말 0원인가요?</summary>
+          <div class="a" data-ko="호스팅은 무료 티어를 씁니다. 매달 나가는 비용은 없고, 새 도메인을 사실 때만 연 $10~15 정도가 실비로 듭니다. 기존 도메인이 있으면 연결만 하면 됩니다."
+            data-en="Hosting runs on a free tier. Nothing is charged monthly; only a new domain costs about $10–15 a year at cost. If you already own a domain, we just connect it."
+            data-vi="Hosting dùng gói miễn phí. Không có phí hàng tháng; chỉ khi mua tên miền mới thì khoảng 10–15 USD/năm theo giá gốc. Đã có tên miền thì chỉ cần kết nối.">호스팅은 무료 티어를 씁니다. 매달 나가는 비용은 없고, 새 도메인을 사실 때만 연 $10~15 정도가 실비로 듭니다. 기존 도메인이 있으면 연결만 하면 됩니다.</div>
+        </details>
+        <details>
+          <summary data-ko="매장 사진이 없으면 어떻게 하나요?" data-en="What if we have no photos?" data-vi="Nếu chưa có ảnh thì sao?">매장 사진이 없으면 어떻게 하나요?</summary>
+          <div class="a" data-ko="배경과 아이콘으로 먼저 완성해 드리고, 사진이 생기면 그때 교체합니다. 사진 촬영이나 모델 섭외는 포함되지 않습니다."
+            data-en="We finish the page with colour backgrounds and icons, then swap in photos when you have them. Photo shoots and models are not included."
+            data-vi="Chúng tôi hoàn thiện bằng nền màu và biểu tượng, sau đó thay ảnh khi spa có. Chụp ảnh và người mẫu không nằm trong gói.">배경과 아이콘으로 먼저 완성해 드리고, 사진이 생기면 그때 교체합니다. 사진 촬영이나 모델 섭외는 포함되지 않습니다.</div>
+        </details>
+        <details>
+          <summary data-ko="결제는 어떻게 하나요?" data-en="How do we pay?" data-vi="Thanh toán thế nào?">결제는 어떻게 하나요?</summary>
+          <div class="a" data-ko="USD·VND·원화 계좌이체 모두 가능합니다. 착수 전에 50%, 오픈 후에 나머지를 받습니다. 착수 전에 취소하시면 전액 환불합니다."
+            data-en="Bank transfer in USD, VND or KRW. Half before we start, the rest after it goes live. Cancel before we start and it is refunded in full."
+            data-vi="Chuyển khoản USD, VND hoặc KRW. 50% trước khi bắt đầu, phần còn lại sau khi mở. Hủy trước khi bắt đầu được hoàn 100%.">USD·VND·원화 계좌이체 모두 가능합니다. 착수 전에 50%, 오픈 후에 나머지를 받습니다. 착수 전에 취소하시면 전액 환불합니다.</div>
+        </details>
+        <details>
+          <summary data-ko="계약 기간이 있나요?" data-en="Is there a contract period?" data-vi="Có ràng buộc thời hạn không?">계약 기간이 있나요?</summary>
+          <div class="a" data-ko="없습니다. 페이지는 계속 매장 것이고, 3개월 추천 노출이 끝난 뒤 자동 연장이나 자동 결제는 없습니다."
+            data-en="No. The page stays yours, and after the three-month placement nothing renews or charges automatically."
+            data-vi="Không. Trang thuộc về spa, và sau 3 tháng ưu tiên không tự gia hạn hay tự trừ tiền.">없습니다. 페이지는 계속 매장 것이고, 3개월 추천 노출이 끝난 뒤 자동 연장이나 자동 결제는 없습니다.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section--sand" id="contact">
+    <div class="wrap">
+      <div class="package-grid">
+        <div>
+          <div class="section-head" style="margin-bottom:26px">
+            <span class="eyebrow" data-ko="문의" data-en="Contact" data-vi="Liên hệ">문의</span>
+            <h2 data-ko="매장 이름과 연락처만 남겨 주세요.<br>24시간 안에 답장합니다."
+                data-en="Leave your shop name and a contact.<br>We reply within 24 hours."
+                data-vi="Để lại tên spa và thông tin liên hệ.<br>Chúng tôi trả lời trong 24 giờ.">매장 이름과 연락처만 남겨 주세요.<br>24시간 안에 답장합니다.</h2>
+            <p data-ko="아래 양식을 채우면 문의 내용이 정리됩니다. 이메일로 바로 보내시거나, 카카오톡·Zalo로 보내실 내용을 복사해 가세요."
+               data-en="Fill this in and we prepare the enquiry for you. Send it by email, or copy it into KakaoTalk or Zalo."
+               data-vi="Điền form, chúng tôi soạn sẵn nội dung. Gửi bằng email hoặc sao chép sang KakaoTalk / Zalo.">아래 양식을 채우면 문의 내용이 정리됩니다. 이메일로 바로 보내시거나, 카카오톡·Zalo로 보내실 내용을 복사해 가세요.</p>
+          </div>
+
+          <form class="form-card" id="lead-form" data-mail-to="jjunwon@gmail.com" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="lf-shop" data-ko="매장 이름 *" data-en="Shop name *" data-vi="Tên spa *">매장 이름 *</label>
+                <input id="lf-shop" name="shop" type="text" autocomplete="organization"
+                       data-ph-ko="예: Sen Biển Spa" data-ph-en="e.g. Sen Biển Spa" data-ph-vi="VD: Sen Biển Spa" placeholder="예: Sen Biển Spa">
+                <span class="err-msg" data-ko="매장 이름을 입력해 주세요." data-en="Please enter the shop name." data-vi="Vui lòng nhập tên spa.">매장 이름을 입력해 주세요.</span>
+              </div>
+              <div class="field">
+                <label for="lf-city" data-ko="도시" data-en="City" data-vi="Thành phố">도시</label>
+                <select id="lf-city" name="city">
+                  <option value="" data-ko="선택" data-en="Select" data-vi="Chọn">선택</option>
+                  <option value="danang" data-ko="다낭" data-en="Da Nang" data-vi="Đà Nẵng">다낭</option>
+                  <option value="hanoi" data-ko="하노이" data-en="Hanoi" data-vi="Hà Nội">하노이</option>
+                  <option value="other" data-ko="그 외 지역" data-en="Elsewhere" data-vi="Nơi khác">그 외 지역</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="lf-person" data-ko="담당자 *" data-en="Contact person *" data-vi="Người phụ trách *">담당자 *</label>
+                <input id="lf-person" name="person" type="text" autocomplete="name"
+                       data-ph-ko="이름 또는 직함" data-ph-en="Name or role" data-ph-vi="Tên hoặc chức vụ" placeholder="이름 또는 직함">
+                <span class="err-msg" data-ko="담당자를 입력해 주세요." data-en="Please enter a contact person." data-vi="Vui lòng nhập người phụ trách.">담당자를 입력해 주세요.</span>
+              </div>
+              <div class="field">
+                <label for="lf-contact" data-ko="연락처 (카톡·Zalo·전화·이메일) *" data-en="Contact (Kakao, Zalo, phone, email) *" data-vi="Liên hệ (Kakao, Zalo, SĐT, email) *">연락처 (카톡·Zalo·전화·이메일) *</label>
+                <input id="lf-contact" name="contact" type="text"
+                       data-ph-ko="카카오톡 ID / Zalo 번호 / 이메일" data-ph-en="Kakao ID / Zalo number / email" data-ph-vi="Kakao ID / số Zalo / email" placeholder="카카오톡 ID / Zalo 번호 / 이메일">
+                <span class="err-msg" data-ko="연락받으실 방법을 적어 주세요." data-en="Please add a way to reach you." data-vi="Vui lòng nhập cách liên hệ.">연락받으실 방법을 적어 주세요.</span>
+              </div>
+              <div class="field field--full">
+                <label data-ko="관심 있는 항목" data-en="Interested in" data-vi="Quan tâm đến">관심 있는 항목</label>
+                <div class="checks">
+                  <label><input type="checkbox" name="want" value="booking page" checked> <span data-ko="예약 페이지" data-en="Booking page" data-vi="Trang đặt lịch">예약 페이지</span></label>
+                  <label><input type="checkbox" name="want" value="Namu top placement"> <span data-ko="Namu 상단 노출" data-en="Namu top placement" data-vi="Ưu tiên trên Namu">Namu 상단 노출</span></label>
+                </div>
+              </div>
+              <div class="field field--full">
+                <label for="lf-message" data-ko="하고 싶은 말" data-en="Anything else" data-vi="Ghi chú thêm">하고 싶은 말</label>
+                <textarea id="lf-message" name="message"
+                          data-ph-ko="매장 규모, 코스 수, 원하는 오픈 날짜 등 편하게 적어 주세요."
+                          data-ph-en="Shop size, number of courses, a date you have in mind — anything helps."
+                          data-ph-vi="Quy mô spa, số liệu trình, ngày mong muốn mở — ghi thoải mái." placeholder="매장 규모, 코스 수, 원하는 오픈 날짜 등 편하게 적어 주세요."></textarea>
+              </div>
+            </div>
+            <div class="btn-row" style="margin-top:20px">
+              <button class="btn btn--primary" type="submit" data-ko="문의 내용 만들기" data-en="Prepare my enquiry" data-vi="Soạn nội dung liên hệ">문의 내용 만들기</button>
+              <a class="btn btn--ghost" href="mailto:jjunwon@gmail.com" data-ko="바로 메일 쓰기" data-en="Email us directly" data-vi="Gửi email trực tiếp">바로 메일 쓰기</a>
+            </div>
+            <p class="form-note" data-ko="남겨 주신 정보는 이 상담에만 사용합니다. 매장 이름과 연락처 외에는 요구하지 않습니다."
+               data-en="What you send is used for this enquiry only. We ask for nothing beyond your shop name and a contact."
+               data-vi="Thông tin chỉ dùng cho việc tư vấn này. Ngoài tên spa và liên hệ, chúng tôi không yêu cầu gì thêm.">남겨 주신 정보는 이 상담에만 사용합니다. 매장 이름과 연락처 외에는 요구하지 않습니다.</p>
+
+            <div class="confirm" id="lead-confirm">
+              <div class="ok"><span class="dot">✓</span><span data-ko="문의 내용이 준비되었습니다" data-en="Your enquiry is ready" data-vi="Nội dung đã sẵn sàng">문의 내용이 준비되었습니다</span></div>
+              <div class="code" id="lead-code">NAMU-LEAD-00000</div>
+              <dl class="summary">
+                <div class="row"><dt data-ko="매장" data-en="Shop" data-vi="Spa">매장</dt><dd id="lead-shop">—</dd></div>
+                <div class="row"><dt data-ko="연락처" data-en="Contact" data-vi="Liên hệ">연락처</dt><dd id="lead-contact">—</dd></div>
+              </dl>
+              <div class="btn-row">
+                <a class="btn btn--primary" id="lead-email" href="mailto:jjunwon@gmail.com" data-ko="이메일로 보내기" data-en="Send by email" data-vi="Gửi bằng email">이메일로 보내기</a>
+                <button class="btn btn--ghost" type="button" id="lead-copy" data-ko="내용 복사 (카톡·Zalo)" data-en="Copy (Kakao, Zalo)" data-vi="Sao chép (Kakao, Zalo)">내용 복사 (카톡·Zalo)</button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <aside class="sticky-card">
+          <div class="form-card" style="padding:26px">
+            <h3 style="margin:0 0 14px;font-size:18px" data-ko="직접 연락하셔도 됩니다" data-en="Or reach us directly" data-vi="Hoặc liên hệ trực tiếp">직접 연락하셔도 됩니다</h3>
+            <ul class="info-list">
+              <li><span class="ic">✉️</span><span><b>Email</b>jjunwon@gmail.com</span></li>
+              <li><span class="ic">🌿</span><span><b>Namu</b>namu-therapy.com</span></li>
+              <li><span class="ic">⏱️</span><span><b data-ko="답장" data-en="Reply" data-vi="Phản hồi">답장</b><span data-ko="24시간 안에 (베트남·한국 시각)" data-en="Within 24 hours (Vietnam / Korea time)" data-vi="Trong 24 giờ (giờ Việt Nam / Hàn Quốc)">24시간 안에 (베트남·한국 시각)</span></span></li>
+              <li><span class="ic">📍</span><span><b data-ko="운영 지역" data-en="Where we work" data-vi="Khu vực">운영 지역</b><span data-ko="다낭 · 하노이" data-en="Da Nang · Hanoi" data-vi="Đà Nẵng · Hà Nội">다낭 · 하노이</span></span></li>
+            </ul>
+          </div>
+          <div class="muted-box" style="margin-top:14px">
+            <h4 data-ko="먼저 보시면 좋은 것" data-en="Worth opening first" data-vi="Nên xem trước">먼저 보시면 좋은 것</h4>
+            <ul>
+              <li><a href="demo-danang-spa.html" data-ko="다낭 스파 샘플 보기" data-en="Da Nang spa sample" data-vi="Mẫu spa Đà Nẵng">다낭 스파 샘플 보기</a></li>
+              <li><a href="demo-hanoi-tour.html" data-ko="하노이 스파·투어 샘플 보기" data-en="Hanoi spa &amp; tour sample" data-vi="Mẫu spa &amp; tour Hà Nội">하노이 스파·투어 샘플 보기</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <div class="brand" style="margin-bottom:10px">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1D9E75"/><path d="M16 7c4.2 3.2 6.3 6.3 6.3 9.3A6.3 6.3 0 0 1 16 22.6a6.3 6.3 0 0 1-6.3-6.3C9.7 13.3 11.8 10.2 16 7z" fill="#fff"/></svg>
+        namu <small>spa web</small>
+      </div>
+      <p style="margin:0;max-width:320px" data-ko="다낭·하노이 매장을 위한 3개국어 예약 페이지 제작." data-en="Three-language booking pages for shops in Da Nang and Hanoi." data-vi="Trang đặt lịch 3 ngôn ngữ cho spa tại Đà Nẵng và Hà Nội.">다낭·하노이 매장을 위한 3개국어 예약 페이지 제작.</p>
+    </div>
+    <div>
+      <h4 data-ko="페이지" data-en="Pages" data-vi="Trang">페이지</h4>
+      <ul>
+        <li><a href="#package" data-ko="패키지" data-en="Package" data-vi="Gói">패키지</a></li>
+        <li><a href="#samples" data-ko="샘플 2종" data-en="Samples" data-vi="Mẫu">샘플 2종</a></li>
+        <li><a href="#faq" data-ko="자주 묻는 질문" data-en="FAQ" data-vi="Hỏi đáp">자주 묻는 질문</a></li>
+        <li><a href="#contact" data-ko="문의" data-en="Contact" data-vi="Liên hệ">문의</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-ko="연락" data-en="Contact" data-vi="Liên hệ">연락</h4>
+      <ul>
+        <li><a href="mailto:jjunwon@gmail.com">jjunwon@gmail.com</a></li>
+        <li><a href="https://namu-therapy.com" rel="noopener">namu-therapy.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="legal" data-ko="© 2026 Namu / Molip Inc. 이 페이지의 두 샘플 매장(Sen Biển Spa, Lotus Lake Spa &amp; Tour)은 판매용으로 만든 가상의 예시이며 실제 매장이 아닙니다."
+      data-en="© 2026 Namu / Molip Inc. The two sample shops on this page (Sen Biển Spa, Lotus Lake Spa &amp; Tour) are fictional examples made for this offer, not real businesses."
+      data-vi="© 2026 Namu / Molip Inc. Hai spa mẫu trong trang (Sen Biển Spa, Lotus Lake Spa &amp; Tour) là ví dụ hư cấu cho bản chào hàng, không phải cơ sở thật.">© 2026 Namu / Molip Inc. 이 페이지의 두 샘플 매장(Sen Biển Spa, Lotus Lake Spa &amp; Tour)은 판매용으로 만든 가상의 예시이며 실제 매장이 아닙니다.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/booking.js"></script>
+</body>
+</html>
