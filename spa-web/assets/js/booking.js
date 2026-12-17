@@ -53,6 +53,30 @@
     } catch (e) { return false; }
   }
 
+  /* Query-string prefill: lets a Namu card or an email link open the form
+     already filled in (course, date, time, guests, room, pickup, notes). */
+  function prefillFromQuery(form) {
+    var q;
+    try { q = new URLSearchParams(location.search); } catch (e) { return; }
+    var keys = ['course', 'date', 'time', 'guests', 'room', 'pickup', 'notes'];
+    keys.forEach(function (k) {
+      var v = q.get(k);
+      if (!v) return;
+      var el = form.querySelector('[name="' + k + '"]');
+      if (!el) return;
+      if (el.tagName === 'SELECT') {
+        el.value = v;
+        if (el.value !== v) return;
+      } else if (el.type === 'date') {
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(v) || v < todayISO()) return;
+        el.value = v;
+      } else {
+        el.value = v;
+      }
+      el.dispatchEvent(new Event('change', { bubbles: true }));
+    });
+  }
+
   /* ------------------------------------------------------------------ *
    *  Shop booking form
    * ------------------------------------------------------------------ */
@@ -66,6 +90,10 @@
 
     var dateEl = form.querySelector('[name="date"]');
     if (dateEl) dateEl.min = todayISO();
+
+    // Deep link from a Namu recommendation card:
+    //   ?course=oil60&date=2026-12-20&time=19:00&guests=2&room=couple&pickup=Hotel%20A
+    prefillFromQuery(form);
 
     // course "choose" buttons in the price table
     $$('[data-pick-course]').forEach(function (btn) {
@@ -124,9 +152,11 @@
         markInvalid(fields.contact, true);
         ok = false;
       }
-      if (dateEl && dateEl.value && dateEl.value < todayISO()) {
-        markInvalid(dateEl, true);
-        ok = false;
+      if (dateEl) {
+        var dv = String(dateEl.value || '');
+        var dateOk = /^\d{4}-\d{2}-\d{2}$/.test(dv) && dv >= todayISO() && !isNaN(Date.parse(dv + 'T00:00:00'));
+        markInvalid(dateEl, !dateOk);
+        if (!dateOk) ok = false;
       }
       if (!ok) {
         var firstBad = form.querySelector('.field.invalid input, .field.invalid select');
